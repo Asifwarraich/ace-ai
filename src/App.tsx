@@ -6,6 +6,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { LanguageProvider } from "@/context/LanguageContext";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import CookieBanner from "@/components/CookieBanner";
 
 const queryClient = new QueryClient();
 
@@ -21,6 +22,7 @@ const App = () => (
                         <Route path="*" element={<NotFound />} />
                     </Routes>
                 </BrowserRouter>
+                <CookieBanner />
             </TooltipProvider>
         </LanguageProvider>
     </QueryClientProvider>
